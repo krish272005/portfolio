@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — Krishna Gunjal</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+</head>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<script>
+  AOS.init({
+    duration: 1000, // animation speed
+    once: true      // only animate once
+  });
+</script>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <h1>krishna gunjal</h1>
+        <p class="subtitle">Web Developer & Designer</p>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="skills.html">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="theme-toggle" aria-pressed="false">dark mode</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about-section">
+      <h2>About Me</h2>
+      <div class="about-flex">
+        <figure>
+          <img src="images/myphoto.jpg" alt="Krishna Gunjal" width="300">
+          <figcaption>Krishna Gunjal — Developer</figcaption>
+        </figure>
+        <article>
+          <p><strong>Hello!</strong> I'm Krishna, a freelance web developer specializing in clean, responsive interfaces.</p>
+          <p>I enjoy turning designs into accessible, maintainable websites with semantic HTML and scalable CSS.</p>
+          <p><mark>Currently</mark> I work on front-end features, small full-stack apps, and freelancing projects that need quick turnarounds.</p>
+          <p><a href="resume.pdf" target="_blank">View my resume</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Krishna Gunjal. All rights reserved.</p>
+  </footer>
+</body>
+</html>
